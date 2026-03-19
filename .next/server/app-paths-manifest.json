@@ -1,0 +1,10 @@
+{
+  "/page": "app/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/bookings/route": "app/api/bookings/route.js",
+  "/api/properties/route": "app/api/properties/route.js",
+  "/admin/properties/page": "app/admin/properties/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/properties/[id]/page": "app/admin/properties/[id]/page.js",
+  "/admin/login/page": "app/admin/login/page.js"
+}
